@@ -7,7 +7,7 @@ To sign up for a slot,  clone, edit to add your name,  and push!
 ### Friday 12/15
 
 * 12:30-12:45: 
-* 12:45-1:00: 
+* 12:45-1:00: Jake and Ethan
 * 1:00 -1:15:  _CLASS PHOTO AND DONUTS_
 * 1:15-1:30:  
 * 1:30-1:45: 
