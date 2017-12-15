@@ -12,7 +12,7 @@ To sign up for a slot,  clone, edit to add your name,  and push!
 * 1:15-1:30:  Duncan Gans
 * 1:30-1:45: Kyle and Derek
 * 1:45-2:00: Drew
-* 2:00-2:15: 
+* 2:00-2:15: Brian and Hallie!
 * 2:15-2:30:
 * 2:30-2:45:
 * 2:45-3:00:
