@@ -21,7 +21,7 @@ To sign up for a slot,  clone, edit to add your name,  and push!
 ### Monday 12/18
 
 * 2:00-2:15:  _CLASS PHOTO AND DONUTS_ (unless everyone can make it on Friday, which would be ideal)
-* 2:15-2:30:
+* 2:15-2:30: Alex & Jack
 * 2:30-2:45: Brooke
 * 2:45-3:00:
 * 3:00-3:15:
