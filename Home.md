@@ -15,7 +15,7 @@ To sign up for a slot,  clone, edit to add your name,  and push!
 * 2:00-2:15: Brian and Hallie!
 * 2:15-2:30: Sally and Do
 * 2:30-2:45: Tucker and Ian
-* 2:45-3:00:
+* 2:45-3:00: Nate and Mike
 
 
 ### Monday 12/18
