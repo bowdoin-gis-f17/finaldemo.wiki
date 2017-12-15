@@ -10,7 +10,7 @@ To sign up for a slot,  clone, edit to add your name,  and push!
 * 12:45-1:00: Jake and Ethan
 * 1:00 -1:15:  _CLASS PHOTO AND DONUTS_
 * 1:15-1:30:  Duncan Gans
-* 1:30-1:45: 
+* 1:30-1:45: Kyle and Derek
 * 1:45-2:00: 
 * 2:00-2:15: 
 * 2:15-2:30:
