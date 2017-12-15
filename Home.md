@@ -43,7 +43,7 @@ Here's the list I have:
 * Mike & Nate 
 * Ethan & Jake 
 * DoYeun & Sally 
-* Brooke 
+
 
 
 **MONDAY 12/18  2-4pm**
@@ -52,3 +52,4 @@ Here's the list I have:
 *   Alex & Jack 
 *   James & ANjulee
 *   Phillip & Jessica
+*   Brooke
