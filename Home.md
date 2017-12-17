@@ -26,7 +26,7 @@ To sign up for a slot,  clone, edit to add your name,  and push!
 * 2:45-3:00: Cristina
 * 3:00-3:15: Jasper & Sabina 
 * 3:15-3:30: Anjulee & James
-
+* 3:30-3:45: Jessica & Phillip
 
 
 
